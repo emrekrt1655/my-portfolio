@@ -36,7 +36,7 @@ const projectList: Project[] = [
     },
     image: "/images/projects/auto-vergleich/auto-vergleich.png",
     githubUrl: "https://github.com/emrekrt1655/auto-vergleich",
-    liveUrl: "",
+    liveUrl: "https://auto-vergleich.vercel.app/",
     mainTechStack: ["Next.js","TypeScript", "React-Query", "TailwindCSS", "AI-Powered"],
     techStack: [
       { name: "React", icon: "devicon-react-original colored" },
@@ -52,6 +52,7 @@ const projectList: Project[] = [
     images: [
       "/images/projects/auto-vergleich/1.png",
     ],
+
     contributionEnabled: true,
   },
   {
@@ -63,7 +64,7 @@ const projectList: Project[] = [
     },
     image: "/images/projects/sendtofuture/paperplan.jpg",
     githubUrl: "https://github.com/emrekrt1655/sendtofuture",
-    liveUrl: "",
+    liveUrl: "https://sendtofuture-nine.vercel.app/",
     mainTechStack: ["Next.js","TypeScript", "TailwindCSS"],
     techStack: [
       { name: "React", icon: "devicon-react-original colored" },
