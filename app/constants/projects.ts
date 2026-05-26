@@ -28,6 +28,38 @@ const contributionText = {
 
 const projectList: Project[] = [
   {
+    slug: "de-index",
+    title: "Stadt-Preis",
+    description: {
+      en: "A community-driven platform to track and compare the cost of living across Germany's major cities. Built around an interactive map, users can explore real-world data on rent, salaries, Döner prices, and cappuccino costs — contributed anonymously in a fast 2-step flow. The platform automatically calculates averages and medians per city, offering a minimalist yet powerful transparency tool for everyday life in Germany.",
+      de: "Eine community-getriebene Plattform zur Erfassung und zum Vergleich der Lebenshaltungskosten in Deutschlands größten Städten. Über eine interaktive Karte können Nutzer reale Daten zu Miete, Gehältern, Döner- und Kaffeepreisen erkunden – anonym und in nur zwei Schritten eingetragen. Die Plattform berechnet automatisch Durchschnitt und Median pro Stadt und bietet ein minimalistisches, aber aussagekräftiges Werkzeug für mehr Transparenz im deutschen Alltag.",
+    },
+    image: "/images/projects/stadt-preis/stadt-preis.jpg",
+    githubUrl: "https://github.com/emrekrt1655/stadt-preis",
+    liveUrl: "https://stadtpreis.vercel.app/en",
+    mainTechStack: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "TailwindCSS",
+      "Leaflet",
+    ],
+    techStack: [
+      { name: "React", icon: "devicon-react-original colored" },
+      { name: "Next.js", icon: "devicon-nextjs-original" },
+      { name: "TypeScript", icon: "devicon-typescript-plain colored" },
+      { name: "Tailwind CSS", icon: "devicon-tailwindcss-plain colored" },
+      { name: "Shadcn/UI", icon: "devicon-react-original colored" },
+      { name: "Supabase", icon: "devicon-supabase-plain colored" },
+      { name: "React Query", icon: "devicon-react-original colored" },
+      { name: "Leaflet", icon: "devicon-javascript-plain colored" },
+      { name: "D3.js", icon: "devicon-d3js-plain colored" },
+      { name: "Next Intl", icon: "devicon-nextjs-original" },
+    ],
+    images: ["/images/projects/de-index/1.png"],
+    contributionEnabled: true,
+  },
+  {
     slug: "auto-compare-app",
     title: "Auto Vergleich App",
     description: {
@@ -37,7 +69,13 @@ const projectList: Project[] = [
     image: "/images/projects/auto-vergleich/auto-vergleich.png",
     githubUrl: "https://github.com/emrekrt1655/auto-vergleich",
     liveUrl: "https://auto-vergleich.vercel.app/",
-    mainTechStack: ["Next.js","TypeScript", "React-Query", "TailwindCSS", "AI-Powered"],
+    mainTechStack: [
+      "Next.js",
+      "TypeScript",
+      "React-Query",
+      "TailwindCSS",
+      "AI-Powered",
+    ],
     techStack: [
       { name: "React", icon: "devicon-react-original colored" },
       { name: "Next.js", icon: "devicon-nextjs-original" },
@@ -49,9 +87,7 @@ const projectList: Project[] = [
       { name: "OpenAI API", icon: "devicon-openai-plain colored" },
       { name: "Car API", icon: "devicon-typescript-plain colored" },
     ],
-    images: [
-      "/images/projects/auto-vergleich/1.png",
-    ],
+    images: ["/images/projects/auto-vergleich/1.png"],
 
     contributionEnabled: true,
   },
@@ -65,7 +101,7 @@ const projectList: Project[] = [
     image: "/images/projects/sendtofuture/paperplan.jpg",
     githubUrl: "https://github.com/emrekrt1655/sendtofuture",
     liveUrl: "https://sendtofuture-nine.vercel.app/",
-    mainTechStack: ["Next.js","TypeScript", "TailwindCSS"],
+    mainTechStack: ["Next.js", "TypeScript", "TailwindCSS"],
     techStack: [
       { name: "React", icon: "devicon-react-original colored" },
       { name: "Next.js", icon: "devicon-nextjs-original" },
@@ -90,7 +126,13 @@ const projectList: Project[] = [
     },
     image: "/images/projects/timesheet/timesheet.png",
     githubUrl: "https://github.com/emrekrt1655/funded-timesheet",
-    mainTechStack: ["Next.js","TypeScript", "TailwindCSS", "Symfony", "Docker"],
+    mainTechStack: [
+      "Next.js",
+      "TypeScript",
+      "TailwindCSS",
+      "Symfony",
+      "Docker",
+    ],
     techStack: [
       { name: "React", icon: "devicon-react-original colored" },
       { name: "Next.js", icon: "devicon-nextjs-original" },
@@ -121,7 +163,7 @@ const projectList: Project[] = [
     image: "/images/projects/ai-chatbot/chatbot.png",
     githubUrl: "https://github.com/emrekrt1655/chatbot-next",
     liveUrl: "",
-    mainTechStack: ["Next.js","TypeScript", "TailwindCSS", "AI-Powered"],
+    mainTechStack: ["Next.js", "TypeScript", "TailwindCSS", "AI-Powered"],
     techStack: [
       { name: "React", icon: "devicon-react-original colored" },
       { name: "Next.js", icon: "devicon-nextjs-original" },
